@@ -7,7 +7,7 @@ Supported devices:
 3. EasyGPRS
 
 Supported features:
-1, configure new equipment
+1. configure new equipment
 2. Management investment
 3, remotely restart the device
 4. Reset the device to factory settings
